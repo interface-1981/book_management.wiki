@@ -1,0 +1,1 @@
+[日本PostgreSQLユーザ会](https://www.postgresql.jp/download)からリンクを経由してダウンロードします。
