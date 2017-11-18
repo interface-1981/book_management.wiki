@@ -10,6 +10,8 @@
 <img width="393" alt="5" src="https://user-images.githubusercontent.com/25605159/32979308-09d0dca2-cc96-11e7-9b49-7cec76ad67a6.PNG">
 
 ## 環境変数の設定
-JAVA_HOME環境変数を設定し動作確認します。
+JAVA_HOME環境変数を設定します。
 <img width="434" alt="6" src="https://user-images.githubusercontent.com/25605159/32979434-96aa6df8-cc98-11e7-98d1-b0b2cec16e56.PNG">
+
+```java -version```を実行しインストールしたVersionが表示されることを確認します。
 <img width="492" alt="7" src="https://user-images.githubusercontent.com/25605159/32979437-98f76cb4-cc98-11e7-98f0-6b2103036215.PNG">
