@@ -1,4 +1,9 @@
 ## ダウンロード
+[Eclipse Packageダウンロード](https://www.eclipse.org/downloads/eclipse-packages/)よりダウンロードする。
+最新のOxygenでもよいのですが、ここではneon[これ](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon3)にしました。右のほうにあるダウンロードリンクよりダウンロードします。
+<img width="651" alt="default" src="https://user-images.githubusercontent.com/25605159/32978814-d0a178f0-cc8c-11e7-9b7b-8aeafb6d6596.PNG">
+
+
 ## インストール
 ## Eclipseの日本語化
 [Pleiades プラグイン・ダウンロード](http://mergedoc.osdn.jp/) より環境に応じて必要なファイルをダウンロードする。
