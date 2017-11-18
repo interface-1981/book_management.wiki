@@ -6,6 +6,7 @@
 
 ダウンロードしたファイルを展開する
 <img width="485" alt="default" src="https://user-images.githubusercontent.com/25605159/32978599-c4bf85f8-cc88-11e7-986c-29b75ae18cc8.PNG">
+
 \pleiades-win\readme\readme_pleiades.txt　にREADMEがあります。
 上記、Pleiadesのフォルダ内のpluginsとfeaturesの中身を、
 Eclipseをインストールしたフォルダのpluginsとfeaturesにそれぞれコピーする。
