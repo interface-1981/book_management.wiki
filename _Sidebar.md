@@ -1,2 +1,2 @@
 1. 環境構築
-　1. Eclipse
+1. 1. Eclipse
