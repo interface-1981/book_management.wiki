@@ -5,3 +5,8 @@
 <img width="442" alt="default" src="https://user-images.githubusercontent.com/25605159/32979213-43b396d2-cc94-11e7-83fa-360fbdfbedc9.PNG">
 
 ## インストール
+特に迷うことなくインストールできると思います。
+<img width="394" alt="1" src="https://user-images.githubusercontent.com/25605159/32979303-feb36330-cc95-11e7-89cb-b3386665fadf.PNG">
+<img width="394" alt="2" src="https://user-images.githubusercontent.com/25605159/32979305-0201e4b2-cc96-11e7-838f-b48c971349f8.PNG">
+<img width="381" alt="4" src="https://user-images.githubusercontent.com/25605159/32979307-06e4c8dc-cc96-11e7-9c56-27978ff6ffa0.PNG">
+<img width="393" alt="5" src="https://user-images.githubusercontent.com/25605159/32979308-09d0dca2-cc96-11e7-9b49-7cec76ad67a6.PNG">
