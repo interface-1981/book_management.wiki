@@ -7,6 +7,7 @@
 ## インストール
 ダウンロードしたインストーラを実行してインストールします。
 途中パスワードを入れるところは自分で適当なパスワードを入れてください。（ここではmanagerとしておきました）
+インストールフォルダとポート情報は初期値のままでいいです。
 <img width="418" alt="default" src="https://user-images.githubusercontent.com/25605159/32980016-ac547e32-cca2-11e7-8150-1ec29f41f51a.PNG">
 <img width="418" alt="1" src="https://user-images.githubusercontent.com/25605159/32980019-aff7bf5e-cca2-11e7-9c85-a3e192641056.PNG">
 <img width="419" alt="2" src="https://user-images.githubusercontent.com/25605159/32980020-b2329abe-cca2-11e7-9797-29a258758afa.PNG">
@@ -16,4 +17,5 @@
 <img width="419" alt="6" src="https://user-images.githubusercontent.com/25605159/32980024-bc975058-cca2-11e7-8093-dd52cebc5386.PNG">
 <img width="418" alt="7" src="https://user-images.githubusercontent.com/25605159/32980025-bef2ce90-cca2-11e7-8371-a273de01fa11.PNG">
 <img width="416" alt="8" src="https://user-images.githubusercontent.com/25605159/32980028-c1631d60-cca2-11e7-9179-8975edbb08e9.PNG">
+<br>
 完了
