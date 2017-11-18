@@ -3,5 +3,5 @@
 * 日本語化
 [プラグインのダウンロード](http://mergedoc.osdn.jp/)
 
-![test](https://drive.google.com/drive/folders/1ebI_9YnbtvKwqnVicEzeXbNA0joiCsK0)
+![test](https://drive.google.com/open?id=18dll-LkHI0wxfUs0u5TQsiUjzlU3piJq)
 * 起動
