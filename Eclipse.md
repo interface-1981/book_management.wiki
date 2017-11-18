@@ -1,5 +1,5 @@
 * ダウンロード
 * インストール
 * 日本語化
-1. [プラグインのダウンロード](http://mergedoc.osdn.jp/)
+[プラグインのダウンロード](http://mergedoc.osdn.jp/)
 * 起動
