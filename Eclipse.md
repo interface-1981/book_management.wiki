@@ -13,7 +13,7 @@ Eclipseをインストールしたフォルダのpluginsとfeaturesにそれぞ�
 
 Eclipseのeclipse.iniファイルをテキストエディタで開き、最下行に以下の行を追加する。
 ```
--Xverify:none  ※Eclipse4.4以降は必須
+-Xverify:none
 -javaagent:plugins/jp.sourceforge.mergedoc.pleiades/pleiades.jar
 ```
 
