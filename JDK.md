@@ -18,5 +18,5 @@ JAVA_HOME<br>
 PATH<br>
 <img width="395" alt="8" src="https://user-images.githubusercontent.com/25605159/32979512-c10f68c2-cc99-11e7-998c-dbce17526acc.PNG">
 
-コマンドプロンプトより```java -version```を実行しインストールしたVersionが表示されることを確認します。<br>
+コマンドプロンプトより``java -version``を実行しインストールしたVersionが表示されることを確認します。<br>
 <img width="492" alt="7" src="https://user-images.githubusercontent.com/25605159/32979437-98f76cb4-cc98-11e7-98f0-6b2103036215.PNG">
