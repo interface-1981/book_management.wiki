@@ -1,5 +1,5 @@
 ## ダウンロード
-[Apache Tomcat](https://tomcat.apache.org/download-90.cgi)から環境にあったものをダウンロード。
+[Apache Tomcat](https://tomcat.apache.org/download-90.cgi)から環境にあったものをダウンロードします。<br>
 ここでは「64-bit Windows zip」を選択しました。
 
 ## インストール
