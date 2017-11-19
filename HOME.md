@@ -12,5 +12,8 @@
 ## 開発への参加方法
 1. GitFlowによる開発
 
-## 参考資料
+## Wiki化する前のドキュメント
 [開発環境構築.xlsx](https://github.com/interface-1981/book_management/files/1485388/default.xlsx)
+[図書管理システム_基本設計.docx](https://github.com/interface-1981/book_management/files/1485390/_.docx)
+[図書管理システム_入出力詳細.xlsx](https://github.com/interface-1981/book_management/files/1485391/_.xlsx)
+[図書管理システム_テーブル定義.xlsx](https://github.com/interface-1981/book_management/files/1485392/_.xlsx)
