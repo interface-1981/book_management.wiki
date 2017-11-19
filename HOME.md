@@ -10,3 +10,4 @@
 1. [設計関連](https://github.com/interface-1981/book_management/wiki/%E8%A8%AD%E8%A8%88%E9%96%A2%E9%80%A3)
 
 ## 開発への参加方法
+1. GitFlowによる開発
