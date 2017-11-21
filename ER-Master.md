@@ -1,0 +1,1 @@
+[ER Master](http://ermaster.sourceforge.net/content/manual/ja/index.html)を参照してください。
